@@ -1,0 +1,10 @@
+services:
+  ubuntu:
+    hostname: ubuntu
+    dns: 1.1.1.1
+    build: .
+    image: ghcr.io/mattirantakomi/dns-debug:test
+    pull_policy: always
+    restart: unless-stopped
+    volumes:
+      - ./logs:/logs
